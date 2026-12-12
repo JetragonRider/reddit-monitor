@@ -1,0 +1,103 @@
+{
+  "Palworld": {
+    "subreddit": "Palworld",
+    "posts": [],
+    "summary": "No data available."
+  },
+  "CS2": {
+    "subreddit": "GlobalOffensive",
+    "posts": [],
+    "summary": "No data available."
+  },
+  "Valorant": {
+    "subreddit": "Valorant",
+    "posts": [],
+    "summary": "No data available."
+  },
+  "LOL": {
+    "subreddit": "leagueoflegends",
+    "posts": [
+      {
+        "title": "This page isn't available right now",
+        "url": "https://www.facebook.com/leagueoflegends",
+        "author": "Facebook User",
+        "score": 0,
+        "num_comments": 0,
+        "upvote_ratio": 0,
+        "selftext": "This page isn't available right now",
+        "link_flair_text": "Facebook",
+        "subreddit": "facebook",
+        "sort_type": "facebook",
+        "created_utc": 0,
+        "classification": "其他",
+        "classification_notes": "无特殊标记",
+        "is_tool_opportunity": false,
+        "is_pain_point": false
+      },
+      {
+        "title": "See more from League of Legends",
+        "url": "https://www.facebook.com/leagueoflegends",
+        "author": "Facebook User",
+        "score": 0,
+        "num_comments": 0,
+        "upvote_ratio": 0,
+        "selftext": "See more from League of Legends",
+        "link_flair_text": "Facebook",
+        "subreddit": "facebook",
+        "sort_type": "facebook",
+        "created_utc": 0,
+        "classification": "其他",
+        "classification_notes": "无特殊标记",
+        "is_tool_opportunity": false,
+        "is_pain_point": false
+      }
+    ],
+    "summary": "[Facebook] (2 posts)\n  - This page isn't available right now\n  - See more from League of Legends\n"
+  },
+  "DeltaForce": {
+    "subreddit": "DeltaForce",
+    "posts": [
+      {
+        "title": "Server Merge with Garena Rolls Out in Stages Starting December 14\nDear Operators,\nWe’ve heard your questions about the planned server merge with Garena, first mentioned during the S12 Dev Stream. We’r",
+        "url": "https://www.facebook.com/DeltaForceGame",
+        "author": "Facebook User",
+        "score": 0,
+        "num_comments": 0,
+        "upvote_ratio": 0,
+        "selftext": "Server Merge with Garena Rolls Out in Stages Starting December 14\nDear Operators,\nWe’ve heard your questions about the planned server merge with Garena, first mentioned during the S12 Dev Stream. We’re now ready to share the rollout schedule, which will begin with Operations (extraction mode) in Europe and the Americas on December 14.… See more",
+        "link_flair_text": "Facebook",
+        "subreddit": "facebook",
+        "sort_type": "facebook",
+        "created_utc": 0,
+        "classification": "其他",
+        "classification_notes": "无特殊标记",
+        "is_tool_opportunity": false,
+        "is_pain_point": false
+      }
+    ],
+    "summary": "[Facebook] (1 posts)\n  - Server Merge with Garena Rolls Out in Stages Starting December 14\nDear Operators,\nWe’ve heard your questions about the planned server merge with Garena, first mentioned during the S12 Dev Stream. We’r\n"
+  },
+  "TFT": {
+    "subreddit": "TeamfightTactics",
+    "posts": [
+      {
+        "title": "See more from Ghiền DTCL Pc",
+        "url": "https://www.facebook.com/TeamfightTactics",
+        "author": "Facebook User",
+        "score": 0,
+        "num_comments": 0,
+        "upvote_ratio": 0,
+        "selftext": "See more from Ghiền DTCL Pc",
+        "link_flair_text": "Facebook",
+        "subreddit": "facebook",
+        "sort_type": "facebook",
+        "created_utc": 0,
+        "classification": "其他",
+        "classification_notes": "无特殊标记",
+        "is_tool_opportunity": false,
+        "is_pain_point": false
+      }
+    ],
+    "summary": "[Facebook] (1 posts)\n  - See more from Ghiền DTCL Pc\n"
+  }
+}
