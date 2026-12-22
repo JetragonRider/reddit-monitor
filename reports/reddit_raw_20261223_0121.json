@@ -1,0 +1,103 @@
+{
+  "Palworld": {
+    "subreddit": "Palworld",
+    "posts": [],
+    "summary": "No data available."
+  },
+  "CS2": {
+    "subreddit": "GlobalOffensive",
+    "posts": [],
+    "summary": "No data available."
+  },
+  "Valorant": {
+    "subreddit": "Valorant",
+    "posts": [],
+    "summary": "No data available."
+  },
+  "LOL": {
+    "subreddit": "leagueoflegends",
+    "posts": [
+      {
+        "title": "The 2026 Year in Review is HERE! Discover your League of Legends persona, relive your biggest W’s, and uncover what picks should be left in your past.… See more",
+        "url": "https://www.facebook.com/leagueoflegends",
+        "author": "Facebook User",
+        "score": 0,
+        "num_comments": 0,
+        "upvote_ratio": 0,
+        "selftext": "The 2026 Year in Review is HERE! Discover your League of Legends persona, relive your biggest W’s, and uncover what picks should be left in your past.… See more",
+        "link_flair_text": "Facebook",
+        "subreddit": "facebook",
+        "sort_type": "facebook",
+        "created_utc": 0,
+        "classification": "其他",
+        "classification_notes": "无特殊标记",
+        "is_tool_opportunity": false,
+        "is_pain_point": false
+      }
+    ],
+    "summary": "[Facebook] (1 posts)\n  - The 2026 Year in Review is HERE! Discover your League of Legends persona, relive your biggest W’s, and uncover what picks should be left in your past.… See more\n"
+  },
+  "DeltaForce": {
+    "subreddit": "DeltaForce",
+    "posts": [
+      {
+        "title": "Streamer Rumble Finals",
+        "url": "https://www.facebook.com/DeltaForceGame",
+        "author": "Facebook User",
+        "score": 0,
+        "num_comments": 0,
+        "upvote_ratio": 0,
+        "selftext": "Streamer Rumble Finals",
+        "link_flair_text": "Facebook",
+        "subreddit": "facebook",
+        "sort_type": "facebook",
+        "created_utc": 0,
+        "classification": "其他",
+        "classification_notes": "无特殊标记",
+        "is_tool_opportunity": false,
+        "is_pain_point": false
+      },
+      {
+        "title": "See more from Delta Force Game",
+        "url": "https://www.facebook.com/DeltaForceGame",
+        "author": "Facebook User",
+        "score": 0,
+        "num_comments": 0,
+        "upvote_ratio": 0,
+        "selftext": "See more from Delta Force Game",
+        "link_flair_text": "Facebook",
+        "subreddit": "facebook",
+        "sort_type": "facebook",
+        "created_utc": 0,
+        "classification": "其他",
+        "classification_notes": "无特殊标记",
+        "is_tool_opportunity": false,
+        "is_pain_point": false
+      }
+    ],
+    "summary": "[Facebook] (2 posts)\n  - Streamer Rumble Finals\n  - See more from Delta Force Game\n"
+  },
+  "TFT": {
+    "subreddit": "TeamfightTactics",
+    "posts": [
+      {
+        "title": "See more from Ghiền DTCL Pc",
+        "url": "https://www.facebook.com/TeamfightTactics",
+        "author": "Facebook User",
+        "score": 0,
+        "num_comments": 0,
+        "upvote_ratio": 0,
+        "selftext": "See more from Ghiền DTCL Pc",
+        "link_flair_text": "Facebook",
+        "subreddit": "facebook",
+        "sort_type": "facebook",
+        "created_utc": 0,
+        "classification": "其他",
+        "classification_notes": "无特殊标记",
+        "is_tool_opportunity": false,
+        "is_pain_point": false
+      }
+    ],
+    "summary": "[Facebook] (1 posts)\n  - See more from Ghiền DTCL Pc\n"
+  }
+}
